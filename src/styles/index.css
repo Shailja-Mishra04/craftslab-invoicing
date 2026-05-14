@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    /* Set base font to 14px as requested */
+    font-size: 14px; 
+    background-color: #ffffff;
+    color: #000000;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    /* Replaced @apply leading-tight to fix image_873af6.png error */
+    line-height: 1.25;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* STARK MINIMALIST SYSTEM */
+  .btn-bw {
+    @apply flex items-center gap-2 px-4 py-2 border border-black bg-white 
+           text-black font-bold uppercase transition-all cursor-pointer;
+  }
+
+  .btn-bw:hover {
+    @apply bg-black text-white;
+  }
+
+  .btn-bw-primary {
+    @apply flex items-center gap-2 px-4 py-2 border border-black bg-black 
+           text-white font-bold uppercase transition-all cursor-pointer;
+  }
+
+  .btn-bw-primary:hover {
+    @apply bg-white text-black;
+  }
+
+  /* FORCED VISIBILITY INPUTS */
+  .input-bw {
+    @apply border border-black px-3 py-2 bg-white text-black outline-none;
+  }
+
+  .summary-bar {
+    @apply flex flex-wrap gap-8 p-6 border border-black bg-[#f9f9f9] my-6;
+  }
+}
